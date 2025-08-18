@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>About • CineVerse</title>
+  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About - CineVerse" />
+  <link rel="icon" href="../assets/favicon.gif" type="image/gif" />
+  <!-- IMPORTANT: keep the ../ path; pages live in /html, CSS in /css -->
+  <link rel="stylesheet" href="../css/styles.css?v=4" />
+
+</head>
+<body>
+  
+  <!-- Preloader disabled by default via CSS to avoid blank if JS fails -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="spinner" aria-label="Loading"></div>
+      <div class="brand"><span class="accent">CineVerse</span></div>
+    </div>
+  </div>
+
+  <header role="banner">
+  <div class="container navbar" role="navigation" aria-label="Primary">
+    <div class="brand">
+      <img src="../assets/logo.jpeg" alt="CineVerse Logo" class="logo" />
+      <a href="index.html"><span class="accent">CineVerse</span></a>
+    </div>
+    <nav class="nav-links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="movies.html">Movies</a>
+      <a href="top-rated.html">Top Rated</a>
+      <a href="genres.html">Genres</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="contact.html">Contact</a>
+      <div class="dropdown">
+        <button class="dropdown-toggle" id="genresDropdown" aria-haspopup="true" aria-expanded="false">Genres ▾</button>
+        <div class="dropdown-menu" role="menu" aria-labelledby="genresDropdown" aria-expanded="false">
+          <a href="../html/genres.html?genre=Action">Action</a>
+<a href="../html/genres.html?genre=Comedy">Comedy</a>
+<a href="../html/genres.html?genre=Drama">Drama</a>
+<a href="../html/genres.html?genre=Horror">Horror</a>
+<a href="../html/genres.html?genre=Sci-Fi">Sci-Fi</a>
+<a href="../html/genres.html?genre=Romance">Romance</a>
+<a href="../html/genres.html?genre=Thriller">Thriller</a>
+<a href="../html/genres.html?genre=Adventure">Adventure</a>
+        </div>
+      </div>
+    </nav>
+    <div class="search-wrap" role="search">
+      <label for="siteSearch" class="visually-hidden">Search Movies</label>
+      <input id="siteSearch" class="site-search" type="search" placeholder="Search movies..." autocomplete="off" aria-label="Search movies">
+      <span class="search-key">/</span>
+    </div>
+    <div class="dropdown auth" id="authDropdown">
+      <button class="icon-btn" id="userMenuBtn" aria-haspopup="true" aria-expanded="false" aria-label="Account menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5Zm0 2c-4 0-8 2-8 6v1h16v-1c0-4-4-6-8-6Z"/></svg>
+      </button>
+      <div class="dropdown-menu auth-menu" role="menu" aria-labelledby="userMenuBtn" aria-expanded="false">
+        <a href="login.html" class="btn small">Login</a>
+        <a href="signup.html" class="btn small">Sign Up</a>
+      </div>
+    </div>
+  </div>
+</header>
+  <main class="container" id="mainContent" tabindex="-1">
+    
+<section class="hero-card">
+  <h1>About CineVerse</h1>
+  <p class="mt-2">CineVerse is a neon-styled movie catalog focused on smooth interactions and accessibility.</p>
+</section>
+<section class="mt-4">
+  <h2>Our Mission</h2>
+  <p class="mt-2">Make discovering movies delightful and fast with an inclusive, mobile-first experience.</p>
+  <h2 class="mt-4">Team</h2>
+  <ul class="mt-2">
+    <li>Product & Design — Neon Studio</li>
+    <li>Frontend Engineering — Flux Labs</li>
+    <li>QA & Accessibility — Prism Collective</li>
+  </ul>
+</section>
+
+  </main>
+  <footer role="contentinfo">
+  <div class="container footer-inner">
+    <div>© 2025 CineVerse</div>
+    <div class="footer-links" aria-label="Footer navigation">
+      <a href="index.html">Home</a><a href="movies.html">Movies</a>
+      <a href="about.html">About</a><a href="contact.html">Contact</a>
+      <a href="top-rated.html">Top Rated</a>
+    </div>
+    <div class="socials" aria-label="Social links">
+      <a href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h3.8l5.1 7 5.3-7H21l-7.5 10 6.7 8H16L10.7 13 5 21H3l7.9-10L3 3z"/></svg></a>
+      <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm10 2H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3Zm-5 4.5A5.5 5.5 0 1 1 6.5 14 5.51 5.51 0 0 1 12 8.5Zm0 2A3.5 3.5 0 1 0 15.5 14 3.5 3.5 0 0 0 12 10.5Zm5.75-3.75a1 1 0 1 1-1-1 1 1 0 0 1 1 1Z"/></svg></a>
+      <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.3 3.5 12 3.5 12 3.5s-7.3 0-9.4.6A3 3 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c2.1.6 9.4.6 9.4.6s7.3 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8ZM9.75 15.5v-7l6 3.5-6 3.5Z"/></svg></a>
+    </div>
+  </div>
+</footer>
+<!-- IMPORTANT: keep ../ paths; pages live in /html; js in /js -->
+<script src="../js/movies.js?v=4" defer></script>
+<script src="../js/script.js?v=4" defer></script>
+  <noscript><div class="container mt-4" style="color:#ffd166">JavaScript seems disabled; interactive features (dropdowns, filters) will be limited.</div></noscript>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Home • CineVerse</title>
+  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Home - CineVerse" />
+  <link rel="icon" href="../assets/favicon.gif" type="image/gif" />
+  <!-- IMPORTANT: keep the ../ path; pages live in /html, CSS in /css -->
+  <link rel="stylesheet" href="../css/styles.css?v=4" />
+
+</head>
+<body>
+  
+  <!-- Preloader disabled by default via CSS to avoid blank if JS fails -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="spinner" aria-label="Loading"></div>
+      <div class="brand"><span class="accent">CineVerse</span></div>
+    </div>
+  </div>
+
+  <header role="banner">
+  <div class="container navbar" role="navigation" aria-label="Primary">
+    <div class="brand">
+      <img src="../assets/logo.jpeg" alt="CineVerse Logo" class="logo" />
+      <a href="index.html"><span class="accent">CineVerse</span></a>
+    </div>
+    <nav class="nav-links" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="movies.html">Movies</a>
+      <a href="top-rated.html">Top Rated</a>
+      <a href="genres.html">Genres</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <div class="dropdown">
+        <button class="dropdown-toggle" id="genresDropdown" aria-haspopup="true" aria-expanded="false">Genres ▾</button>
+        <div class="dropdown-menu" role="menu" aria-labelledby="genresDropdown" aria-expanded="false">
+          <a href="../html/genres.html?genre=Action">Action</a>
+<a href="../html/genres.html?genre=Comedy">Comedy</a>
+<a href="../html/genres.html?genre=Drama">Drama</a>
+<a href="../html/genres.html?genre=Horror">Horror</a>
+<a href="../html/genres.html?genre=Sci-Fi">Sci-Fi</a>
+<a href="../html/genres.html?genre=Romance">Romance</a>
+<a href="../html/genres.html?genre=Thriller">Thriller</a>
+<a href="../html/genres.html?genre=Adventure">Adventure</a>
+        </div>
+      </div>
+    </nav>
+    <div class="search-wrap" role="search">
+      <label for="siteSearch" class="visually-hidden">Search Movies</label>
+      <input id="siteSearch" class="site-search" type="search" placeholder="Search movies..." autocomplete="off" aria-label="Search movies">
+      <span class="search-key">/</span>
+    </div>
+    <div class="dropdown auth" id="authDropdown">
+      <button class="icon-btn" id="userMenuBtn" aria-haspopup="true" aria-expanded="false" aria-label="Account menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5Zm0 2c-4 0-8 2-8 6v1h16v-1c0-4-4-6-8-6Z"/></svg>
+      </button>
+      <div class="dropdown-menu auth-menu" role="menu" aria-labelledby="userMenuBtn" aria-expanded="false">
+        <a href="login.html" class="btn small">Login</a>
+        <a href="signup.html" class="btn small">Sign Up</a>
+      </div>
+    </div>
+  </div>
+</header>
+  <main class="container" id="mainContent" tabindex="-1">
+    
+<section class="hero">
+  <div>
+    <h1>Your portal to cinematic worlds.</h1>
+    <a class="btn" href="movies.html">Explore Movies</a>
+  </div>
+  <div class="hero-card" aria-label="Featured trailer">
+    <div class="video-wrap">
+      <video src="../assets/trailers/lalam.mp4" controls aria-label="Featured trailer video"></video>
+    </div>
+  </div>
+</section>
+<h2 class="mt-4">Featured</h2>
+<section class="grid movies mt-2" id="homeGrid" aria-label="Featured movies">
+
+    <article class="card movie-card" tabindex="0" data-title="Inception" data-genre="Sci-Fi" data-rating="8.8">
+      <span position="relative" class="rate-badge good" aria-label="Rating">⭐ 8.8</span>
+      <img src="../assets/posters/inception.jpg" alt="Inception poster"  loading="lazy" />
+      <div class="content">
+        <h3>Inception</h3>
+        <div class="meta"><span>Sci-Fi</span><span>2h 28m</span></div>
+        <a class="btn mt-2" href="movie-inception.html">Details →</a>
+      </div>
+    </article>
+    
+    <article class="card movie-card" tabindex="0" data-title="The Matrix" data-genre="Sci-Fi" data-rating="8.7">
+      <span position="relative" class="rate-badge good" aria-label="Rating">⭐ 8.7</span>
+      <img src="../assets/posters/the-matrix.jpg" alt="The Matrix poster" loading="lazy" />
+      <div class="content">
+        <h3>The Matrix</h3>
+        <div class="meta"><span>Sci-Fi</span><span>2h 16m</span></div>
+        <a class="btn mt-2" href="movie-the-matrix.html">Details →</a>
+      </div>
+    </article>
+    
+    <article class="card movie-card" tabindex="0" data-title="Avengers: Endgame" data-genre="Action" data-rating="8.4">
+      <span position="relative" class="rate-badge good" aria-label="Rating">⭐ 8.4</span>
+      <img src="../assets/posters/avengers-endgame.jpg" alt="Avengers: Endgame poster" loading="lazy" />
+      <div class="content">
+        <h3>Avengers: Endgame</h3>
+        <div class="meta"><span>Action</span><span>3h 1m</span></div>
+        <a class="btn mt-2" href="movie-avengers-endgame.html">Details →</a>
+      </div>
+    </article>
+    
+    <article class="card movie-card" tabindex="0" data-title="Interstellar" data-genre="Sci-Fi" data-rating="8.6">
+      <span position="relative" class="rate-badge good" aria-label="Rating">⭐ 8.6</span>
+      <img src="../assets/posters/interstellar.jpg" alt="Interstellar poster" loading="lazy" />
+      <div class="content">
+        <h3>Interstellar</h3>
+        <div class="meta"><span>Sci-Fi</span><span>2h 49m</span></div>
+        <a class="btn mt-2" href="movie-interstellar.html">Details →</a>
+      </div>
+    </article>
+    
+    <article class="card movie-card" tabindex="0" data-title="The Dark Knight" data-genre="Thriller" data-rating="9.0">
+      <span position="relative" class="rate-badge good" aria-label="Rating">⭐ 9.0</span>
+      <img src="../assets/posters/the-dark-knight.jpg" alt="The Dark Knight poster" loading="lazy" />
+      <div class="content">
+        <h3>The Dark Knight</h3>
+        <div class="meta"><span>Thriller</span><span>2h 32m</span></div>
+        <a class="btn mt-2" href="movie-the-dark-knight.html">Details →</a>
+      </div>
+    </article>
+    
+    <article class="card movie-card" tabindex="0" data-title="Pulp Fiction" data-genre="Drama" data-rating="8.9">
+      <span position="relative" class="rate-badge good" aria-label="Rating">⭐ 8.9</span>
+      <img src="../assets/posters/pulp-fiction.jpg" alt="Pulp Fiction poster" loading="lazy" />
+      <div class="content">
+        <h3>Pulp Fiction</h3>
+        <div class="meta"><span>Drama</span><span>2h 34m</span></div>
+        <a class="btn mt-2" href="movie-pulp-fiction.html">Details →</a>
+      </div>
+    </article>
+    
+</section>
+
+  </main>
+  <footer role="contentinfo">
+  <div class="container footer-inner">
+    <div>© 2025 CineVerse</div>
+    <div class="footer-links" aria-label="Footer navigation">
+      <a href="index.html">Home</a><a href="movies.html">Movies</a>
+      <a href="about.html">About</a><a href="contact.html">Contact</a>
+      <a href="top-rated.html">Top Rated</a>
+    </div>
+    <div class="socials" aria-label="Social links">
+      <a href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h3.8l5.1 7 5.3-7H21l-7.5 10 6.7 8H16L10.7 13 5 21H3l7.9-10L3 3z"/></svg></a>
+      <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm10 2H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3Zm-5 4.5A5.5 5.5 0 1 1 6.5 14 5.51 5.51 0 0 1 12 8.5Zm0 2A3.5 3.5 0 1 0 15.5 14 3.5 3.5 0 0 0 12 10.5Zm5.75-3.75a1 1 0 1 1-1-1 1 1 0 0 1 1 1Z"/></svg></a>
+      <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.3 3.5 12 3.5 12 3.5s-7.3 0-9.4.6A3 3 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c2.1.6 9.4.6 9.4.6s7.3 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8ZM9.75 15.5v-7l6 3.5-6 3.5Z"/></svg></a>
+    </div>
+  </div>
+</footer>
+<!-- IMPORTANT: keep ../ paths; pages live in /html; js in /js -->
+<script src="../js/movies.js?v=4" defer></script>
+<script src="../js/script.js?v=4" defer></script>
+  <noscript><div class="container mt-4" style="color:#ffd166">JavaScript seems disabled; interactive features (dropdowns, filters) will be limited.</div></noscript>
+</body>
+</html>
